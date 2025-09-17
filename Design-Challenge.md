@@ -1,4 +1,4 @@
-# Buurtkrant Bajes Lab
+# Bajes Lab
 ...
 
 ## Resources
