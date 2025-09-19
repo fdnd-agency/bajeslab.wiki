@@ -7,6 +7,8 @@ In Bajeskwartier staat inspiratie, beleven en vooruitgang centraal. Zo doet het 
 
 **Design challenge: Ontwerp en ontwikkel een webapplicatie die de veelzijdigheid en het innovatieve karakter van het Bajeskwartier weerspiegelt. Het platform moet een interactieve en inspirerende ervaring bieden, waarbij duurzaamheid, circulariteit, en gezond stedelijk leven centraal staan.**
 
+[Project board](https://github.com/orgs/fdnd-agency/projects/75)
+
 ## Resources
 
 ### Design
