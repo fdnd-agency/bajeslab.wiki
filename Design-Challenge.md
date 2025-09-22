@@ -16,6 +16,7 @@ Gebiedsontwikkelaar AM, de Hogeschool van Amsterdam en diverse praktijkpartners 
 
 ### Content
 [Directus](https://fdnd-agency.directus.app/admin/content/hull_projects)
+
 Meer informatie is te vinden in het [Teams kanaal van het HULL](https://teams.microsoft.com/l/team/19%3AFOVV2GL70-I4eYh406eUKyx03Nss9Z-9gR0hTUdmYus1%40thread.tacv2/conversations?groupId=146f4008-14e3-4d44-b443-b9d100a7c4bd&tenantId=0907bb1e-21fc-476f-8843-02d09ceb59a7)
 
 ## Studentenwerk
